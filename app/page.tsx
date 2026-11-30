@@ -14,20 +14,22 @@ type Product = {
 };
 
 const products: Product[] = [
-  { id: 1, name: "Brique creuse", type: "Creuse", dimension: "10 × 20 × 40", price: 310, unit: "pièce", category: "Creuses" },
-  { id: 2, name: "Brique creuse", type: "Creuse", dimension: "10 × 20 × 50", price: 320, unit: "pièce", category: "Creuses" },
-  { id: 3, name: "Brique creuse", type: "Creuse", dimension: "15 × 20 × 40", price: 450, unit: "pièce", category: "Creuses" },
-  { id: 4, name: "Brique creuse", type: "Creuse", dimension: "15 × 20 × 50", price: 490, unit: "pièce", category: "Creuses" },
-  { id: 5, name: "Brique creuse", type: "Creuse", dimension: "20 × 20 × 40", price: 450, unit: "pièce", category: "Creuses" },
+   { id: 2, name: "Brique creuse", type: "Creuse", dimension: "10 × 20 × 50", price: 420, unit: "pièce", category: "Creuses" },
+  { id: 3, name: "Brique creuse", type: "Creuse", dimension: "15 × 20 × 40", price: 500, unit: "pièce", category: "Creuses" },
+  { id: 4, name: "Brique creuse", type: "Creuse", dimension: "15 × 20 × 50", price: 510, unit: "pièce", category: "Creuses" },
+  { id: 5, name: "Brique creuse", type: "Creuse", dimension: "20 × 20 × 40", price: 600, unit: "pièce", category: "Creuses" },
   { id: 6, name: "Brique creuse", type: "Creuse", dimension: "20 × 20 × 50", price: 610, unit: "pièce", category: "Creuses" },
-  { id: 7, name: "Brique pleine", type: "Pleine", dimension: "15 × 20 × 50", price: 680, unit: "pièce", category: "Pleines" },
-  { id: 8, name: "Brique pleine", type: "Pleine", dimension: "20 × 20 × 40", price: 640, unit: "pièce", category: "Pleines" },
-  { id: 9, name: "Hourdis", type: "Hourdis", dimension: "12 × 20 × 50", price: 410, unit: "pièce", category: "Hourdis" },
-  { id: 10, name: "Hourdis", type: "Hourdis", dimension: "16 × 20 × 50", price: 490, unit: "pièce", category: "Hourdis" },
-  { id: 11, name: "Hourdis", type: "Hourdis", dimension: "20 × 20 × 50", price: 600, unit: "pièce", category: "Hourdis" },
-  { id: 12, name: "Pavé", type: "Pavé", dimension: "Dimension 6", price: 5000, unit: "m²", category: "Pavés" },
-  { id: 13, name: "Pavé", type: "Pavé", dimension: "Dimension 8", price: 5500, unit: "m²", category: "Pavés" },
-  { id: 14, name: "Pavé", type: "Pavé", dimension: "Dimension 10", price: 8500, unit: "m²", category: "Pavés" },
+  { id: 16, name: "Brique creuse", type: "Creuse", dimension: "10 × 10 × 40", price: 380, unit: "pièce", category: "Creuses" },
+    { id: 7, name: "Brique pleine", type: "Pleine", dimension: "15 × 20 × 50", price: 850, unit: "pièce", category: "Pleines" },
+  { id: 8, name: "Brique pleine", type: "Pleine", dimension: "20 × 20 × 40", price: 800, unit: "pièce", category: "Pleines" },
+  { id: 15, name: "Brique pleine", type: "Pleine", dimension: "15 × 20 × 40", price: 700, unit: "pièce", category: "Pleines" },
+   { id: 9, name: "Hourdis", type: "Hourdis", dimension: "12 × 20 × 50", price: 480, unit: "pièce", category: "Hourdis" },
+  { id: 10, name: "Hourdis", type: "Hourdis", dimension: "16 × 20 × 50", price: 525, unit: "pièce", category: "Hourdis" },
+  { id: 11, name: "Hourdis", type: "Hourdis", dimension: "20 × 20 × 50", price: 650, unit: "pièce", category: "Hourdis" },
+  { id: 17, name: "Hourdis", type: "Hourdis", dimension: "15 × 20 × 50", price: 500, unit: "pièce", category: "Hourdis" },
+   { id: 12, name: "Pavé", type: "Pavé", dimension: "Dimension 6", price: 6000, unit: "m²", category: "Pavés" },
+  { id: 13, name: "Pavé", type: "Pavé", dimension: "Dimension 8", price: 7500, unit: "m²", category: "Pavés" },
+  { id: 14, name: "Pavé", type: "Pavé", dimension: "Dimension 10", price: 9000, unit: "m²", category: "Pavés" },
 ];
 
 const categories = ["Tous", "Creuses", "Pleines", "Hourdis", "Pavés"];
@@ -106,7 +108,7 @@ export default function Home() {
     ].join("\n");
 
     window.open(
-      `https://wa.me/221775060367?text=${encodeURIComponent(message)}`,
+      `https://wa.me/221762397283?text=${encodeURIComponent(message)}`,
       "_blank"
     );
   };
@@ -115,24 +117,20 @@ export default function Home() {
     <main className="min-h-screen bg-white text-[#292929]">
       {/* BARRE D'ANNONCE */}
       <div className="bg-[#9e292d] px-4 py-2 text-center text-xs font-semibold text-white sm:text-sm">
-        BRIQUETERIE MODERNE DU SÉNÉGAL — La qualité au service de vos constructions
+        BRIQUETERIE MODERNE DU SÉNÉGAL — Un partenaire garanti pour vos constructions
       </div>
 
       {/* NAVIGATION */}
       <header className="sticky top-0 z-40 border-b border-gray-100 bg-white/95 shadow-sm backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4">
           <a href="#accueil" className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#9e292d] text-2xl text-white">
-              🧱
-            </div>
-            <div>
-              <div className="text-xl font-black tracking-tight text-[#9e292d]">
-                BMS
-              </div>
-              <div className="text-[9px] font-bold uppercase tracking-wider text-gray-500">
-                Briqueterie Moderne du Sénégal
-              </div>
-            </div>
+            <div className="flex items-center">
+  <img
+    src="/bms-logo.jpeg"
+    alt="Logo BMS - Briqueterie Moderne du Sénégal"
+    className="h-14 w-auto object-contain"
+  />
+</div>
           </a>
 
           <nav className="hidden items-center gap-8 text-sm font-semibold lg:flex">
@@ -143,7 +141,7 @@ export default function Home() {
           </nav>
 
           <a
-            href="#commander"
+            href="#produits"
             className="rounded-full bg-[#a52b30] px-5 py-3 text-xs font-bold text-white shadow-lg transition hover:bg-[#812126] sm:text-sm"
           >
             Commander
@@ -162,12 +160,12 @@ export default function Home() {
           <div className="animate-[fadeIn_0.8s_ease-out]">
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-red-200">
               <span className="h-2 w-2 rounded-full bg-red-400" />
-              Votre partenaire construction
+              Un bon prix avec une bonne qualité
             </div>
 
             <h1 className="max-w-2xl text-4xl font-black leading-tight sm:text-5xl md:text-6xl">
-              Des briques de qualité pour bâtir{" "}
-              <span className="text-[#e66b6f]">l&apos;avenir.</span>
+              Des briques de qualité pour{" "}
+<span className="text-[#e66b6b]">vos constructions.</span>
             </h1>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-gray-300 sm:text-lg">
@@ -184,7 +182,7 @@ export default function Home() {
                 Découvrir nos produits →
               </a>
               <a
-                href="https://wa.me/221775060367"
+                href="https://wa.me/221762397283"
                 target="_blank"
                 rel="noreferrer"
                 className="rounded-lg border border-white/40 px-7 py-4 font-bold text-white transition hover:bg-white/10"
@@ -258,180 +256,187 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PRODUITS */}
+            {/* PRODUITS ET COMMANDE */}
       <section id="produits" className="bg-[#f7f7f7] px-5 py-20">
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
-            <div>
-              <span className="text-xs font-black uppercase tracking-[0.2em] text-[#ae3035]">
-                Notre catalogue
-              </span>
-              <h2 className="mt-3 text-3xl font-black sm:text-4xl">
-                Découvrez nos produits
-              </h2>
-              <p className="mt-3 text-sm text-gray-500">
-                Sélectionnez vos produits et préparez votre commande.
-              </p>
-            </div>
-            <a href="#commander" className="font-bold text-[#ae3035] hover:underline">
-              Passer une commande →
-            </a>
-          </div>
-
-          <div className="mt-9 flex flex-wrap gap-2">
-            {categories.map((item) => (
-              <button
-                key={item}
-                onClick={() => setCategory(item)}
-                className={`rounded-full px-5 py-3 text-sm font-bold transition ${
-                  category === item
-                    ? "bg-[#a52b30] text-white shadow-lg"
-                    : "border border-gray-200 bg-white text-gray-600 hover:border-[#a52b30] hover:text-[#a52b30]"
-                }`}
-              >
-                {item}
-              </button>
-            ))}
-          </div>
-
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {filteredProducts.map((product) => (
-              <article
-                key={product.id}
-                className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl"
-              >
-                <div className="flex h-44 items-center justify-center bg-gradient-to-br from-gray-200 to-gray-400">
-                  <div className="text-7xl transition duration-300 group-hover:scale-110">🧱</div>
-                </div>
-                <div className="p-5">
-                  <span className="rounded-full bg-red-50 px-3 py-1 text-[10px] font-bold uppercase text-[#ae3035]">
-                    {product.category}
-                  </span>
-                  <h3 className="mt-4 text-lg font-extrabold">{product.name}</h3>
-                  <p className="mt-1 text-sm text-gray-500">
-                    Dimension : {product.dimension}
-                  </p>
-                  <div className="mt-4 flex items-center justify-between gap-2">
-                    <div className="font-black text-[#ae3035]">
-                      {formatPrice(product.price)}
-                      <span className="ml-1 text-xs font-medium text-gray-400">/ {product.unit}</span>
-                    </div>
-                  </div>
-                  <div className="mt-5 flex items-center gap-3">
-                    <input
-                      type="number"
-                      min="0"
-                      value={quantities[product.id] || ""}
-                      onChange={(e) => updateQuantity(product.id, Number(e.target.value))}
-                      placeholder="Quantité"
-                      className="min-w-0 flex-1 rounded-lg border border-gray-200 px-3 py-3 text-sm outline-none focus:border-[#ae3035]"
-                    />
-                    <button
-                      onClick={() => {
-                        if ((quantities[product.id] || 0) < 1) {
-                          updateQuantity(product.id, 1);
-                        }
-                        setShowOrder(true);
-                      }}
-                      className="rounded-lg bg-[#a52b30] px-4 py-3 text-sm font-bold text-white transition hover:bg-[#812126]"
-                    >
-                      Ajouter
-                    </button>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* COMMANDE */}
-      <section id="commander" className="mx-auto max-w-7xl px-5 py-20">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr]">
-          <div>
+          <div className="mb-10">
             <span className="text-xs font-black uppercase tracking-[0.2em] text-[#ae3035]">
-              Votre projet commence ici
+              Notre catalogue
             </span>
-            <h2 className="mt-4 text-3xl font-black sm:text-4xl">
-              Préparez votre commande
+            <h2 className="mt-3 text-3xl font-black sm:text-4xl">
+              Découvrez nos produits
             </h2>
-            <p className="mt-5 leading-8 text-gray-500">
-              Choisissez les produits, renseignez les quantités et transmettez
-              votre demande directement à notre équipe sur WhatsApp.
+            <p className="mt-3 text-sm text-gray-500">
+              Sélectionnez vos produits, renseignez les quantités et préparez votre commande.
             </p>
-            <div className="mt-8 rounded-2xl bg-[#a52b30] p-7 text-white">
-              <div className="text-3xl">📦</div>
-              <h3 className="mt-4 text-xl font-extrabold">Une commande sur mesure</h3>
-              <p className="mt-3 text-sm leading-7 text-red-100">
-                Notre équipe pourra vous confirmer la disponibilité, le montant
-                définitif et les conditions de livraison.
-              </p>
-            </div>
           </div>
 
-          <div className="rounded-2xl border border-gray-100 bg-white p-6 shadow-xl sm:p-8">
-            <h3 className="text-xl font-black">Récapitulatif de commande</h3>
-            <p className="mt-2 text-sm text-gray-500">
-              Vos produits sélectionnés apparaîtront ici.
-            </p>
+          <div className="grid items-start gap-8 lg:grid-cols-[1.5fr_1fr]">
+            {/* CATALOGUE DES PRODUITS */}
+            <div>
+              <div className="mb-7 flex flex-wrap gap-2">
+                {categories.map((item) => (
+                  <button
+                    key={item}
+                    onClick={() => setCategory(item)}
+                    className={`rounded-full px-5 py-3 text-sm font-bold transition ${
+                      category === item
+                        ? "bg-[#a52b30] text-white shadow-lg"
+                        : "border border-gray-200 bg-white text-gray-600 hover:border-[#a52b30] hover:text-[#a52b30]"
+                    }`}
+                  >
+                    {item}
+                  </button>
+                ))}
+              </div>
 
-            <div className="mt-6 space-y-3">
-              {selectedProducts.length === 0 ? (
-                <div className="rounded-xl bg-gray-50 p-5 text-center text-sm text-gray-400">
-                  Aucun produit sélectionné pour le moment.
-                </div>
-              ) : (
-                selectedProducts.map((product) => (
-                  <div key={product.id} className="flex items-center justify-between gap-3 border-b border-gray-100 pb-3 text-sm">
-                    <div>
-                      <div className="font-bold">{product.name}</div>
-                      <div className="text-xs text-gray-500">
-                        {product.dimension} · {product.quantity} {product.unit}(s)
+              <div className="grid gap-5 sm:grid-cols-2">
+                {filteredProducts.map((product) => (
+                  <article
+                    key={product.id}
+                    className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+                  >
+                    <div className="flex h-36 items-center justify-center bg-gradient-to-br from-gray-200 to-gray-400">
+                      <div className="text-7xl transition duration-300 group-hover:scale-110">
+                        🧱
                       </div>
                     </div>
-                    <div className="font-bold text-[#ae3035]">
-                      {formatPrice(product.subtotal)}
+
+                    <div className="p-5">
+                      <span className="rounded-full bg-red-50 px-3 py-1 text-[10px] font-bold uppercase text-[#ae3035]">
+                        {product.category}
+                      </span>
+
+                      <h3 className="mt-4 text-lg font-extrabold">
+                        {product.name}
+                      </h3>
+
+                      <p className="mt-1 text-sm text-gray-500">
+                        Dimension : {product.dimension}
+                      </p>
+
+                      <div className="mt-4 font-black text-[#ae3035]">
+                        {formatPrice(product.price)}
+                        <span className="ml-1 text-xs font-medium text-gray-400">
+                          / {product.unit}
+                        </span>
+                      </div>
+
+                      <div className="mt-5 flex items-center gap-2">
+                        <input
+                          type="number"
+                          min="0"
+                          value={quantities[product.id] || ""}
+                          onChange={(e) =>
+                            updateQuantity(product.id, Number(e.target.value))
+                          }
+                          placeholder="Quantité"
+                          className="min-w-0 flex-1 rounded-lg border border-gray-200 px-3 py-3 text-sm outline-none focus:border-[#ae3035]"
+                        />
+
+                        <button
+                          onClick={() => {
+                            if ((quantities[product.id] || 0) < 1) {
+                              updateQuantity(product.id, 1);
+                            }
+                            setShowOrder(true);
+                          }}
+                          className="rounded-lg bg-[#a52b30] px-4 py-3 text-sm font-bold text-white transition hover:bg-[#812126]"
+                        >
+                          Ajouter
+                        </button>
+                      </div>
                     </div>
-                  </div>
-                ))
-              )}
+                  </article>
+                ))}
+              </div>
             </div>
 
-            <div className="mt-5 flex justify-between border-t border-gray-200 pt-5 text-lg font-black">
-              <span>Total estimatif</span>
-              <span className="text-[#ae3035]">{formatPrice(total)}</span>
-            </div>
+            {/* RECAPITULATIF DE COMMANDE */}
+            <div
+              id="commander"
+              className="lg:sticky lg:top-24 rounded-2xl border border-gray-100 bg-white p-6 shadow-xl sm:p-8"
+            >
+              <span className="text-xs font-black uppercase tracking-[0.2em] text-[#ae3035]">
+                Votre projet commence ici
+              </span>
 
-            <div className="mt-7 space-y-4">
-              <input
-                value={customerName}
-                onChange={(e) => setCustomerName(e.target.value)}
-                placeholder="Votre nom complet *"
-                className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#ae3035]"
-              />
-              <input
-                value={customerPhone}
-                onChange={(e) => setCustomerPhone(e.target.value)}
-                placeholder="Votre numéro de téléphone *"
-                type="tel"
-                className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#ae3035]"
-              />
-              <input
-                value={delivery}
-                onChange={(e) => setDelivery(e.target.value)}
-                placeholder="Adresse de livraison (facultatif)"
-                className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#ae3035]"
-              />
-              <button
-                onClick={sendOrder}
-                className="w-full rounded-lg bg-[#168b55] px-5 py-4 font-extrabold text-white shadow-lg transition hover:bg-[#116c42]"
-              >
-                Envoyer ma commande sur WhatsApp →
-              </button>
-              <p className="text-center text-xs leading-5 text-gray-400">
-                Le montant est estimatif. Les frais de livraison et les modalités
-                de paiement seront confirmés par BMS.
+              <h3 className="mt-3 text-2xl font-black">
+                Récapitulatif de commande
+              </h3>
+
+              <p className="mt-2 text-sm text-gray-500">
+                Vos produits sélectionnés apparaîtront ici.
               </p>
+
+              <div className="mt-6 space-y-3">
+                {selectedProducts.length === 0 ? (
+                  <div className="rounded-xl bg-gray-50 p-5 text-center text-sm text-gray-400">
+                    Aucun produit sélectionné pour le moment.
+                  </div>
+                ) : (
+                  selectedProducts.map((product) => (
+                    <div
+                      key={product.id}
+                      className="flex items-center justify-between gap-3 border-b border-gray-100 pb-3 text-sm"
+                    >
+                      <div>
+                        <div className="font-bold">{product.name}</div>
+                        <div className="text-xs text-gray-500">
+                          {product.dimension} · {product.quantity} {product.unit}(s)
+                        </div>
+                      </div>
+
+                      <div className="font-bold text-[#ae3035]">
+                        {formatPrice(product.subtotal)}
+                      </div>
+                    </div>
+                  ))
+                )}
+              </div>
+
+              <div className="mt-5 flex justify-between border-t border-gray-200 pt-5 text-lg font-black">
+                <span>Total estimatif</span>
+                <span className="text-[#ae3035]">
+                  {formatPrice(total)}
+                </span>
+              </div>
+
+              <div className="mt-7 space-y-4">
+                <input
+                  value={customerName}
+                  onChange={(e) => setCustomerName(e.target.value)}
+                  placeholder="Votre nom complet *"
+                  className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#ae3035]"
+                />
+
+                <input
+                  value={customerPhone}
+                  onChange={(e) => setCustomerPhone(e.target.value)}
+                  placeholder="Votre numéro de téléphone *"
+                  type="tel"
+                  className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#ae3035]"
+                />
+
+                <input
+                  value={delivery}
+                  onChange={(e) => setDelivery(e.target.value)}
+                  placeholder="Adresse de livraison (facultatif)"
+                  className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#ae3035]"
+                />
+
+                <button
+                  onClick={sendOrder}
+                  className="w-full rounded-lg bg-[#168b55] px-5 py-4 font-extrabold text-white shadow-lg transition hover:bg-[#116c42]"
+                >
+                  Envoyer ma commande sur WhatsApp →
+                </button>
+
+                <p className="text-center text-xs leading-5 text-gray-400">
+                  Le montant est estimatif. Les frais de livraison et les modalités
+                  de paiement seront confirmés par BMS.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -453,11 +458,11 @@ export default function Home() {
               <a href="tel:+221762397283" className="block hover:text-red-300">
                 ☎ 76 239 72 83
               </a>
-              <a href="tel:+221775060367" className="block hover:text-red-300">
-                ☎ 77 506 03 67
+              <a href="tel:+221762397283" className="block hover:text-red-300">
+                ☎ 76 239 72 83
               </a>
               <a
-                href="https://wa.me/221775060367"
+                href="https://wa.me/221762397283"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-block rounded-lg bg-[#168b55] px-5 py-3 font-bold text-white transition hover:bg-[#116c42]"
@@ -474,7 +479,7 @@ export default function Home() {
   </div>
 
   <div className="mt-3 text-sm text-gray-400">
-    La qualité au service de vos constructions.
+   Un partenaire garanti pour vos constructions.
   </div>
 
   <div className="mt-8 border-t border-white/10 pt-8">
@@ -505,7 +510,7 @@ export default function Home() {
 
       {/* BOUTON WHATSAPP FLOTTANT */}
       <a
-        href="https://wa.me/221775060367"
+        href="https://wa.me/221762397283"
         target="_blank"
         rel="noreferrer"
         aria-label="Contacter BMS sur WhatsApp"
