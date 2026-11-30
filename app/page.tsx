@@ -256,6 +256,22 @@ export default function Home() {
         </div>
       </section>
 
+            {/* NOTRE ÉQUIPE */}
+<section id="equipe" className="bg-white px-5 py-16">
+  <div className="mx-auto max-w-6xl">
+    <div className="overflow-hidden rounded-3xl border border-gray-100 shadow-lg">
+      <img
+        src="/equipe-bms.png"
+        alt="L'équipe de la Briqueterie Moderne du Sénégal"
+        className="h-auto w-full object-cover"
+      />
+
+      <div className="px-6 py-10 text-center sm:px-12">
+        
+      </div>
+    </div>
+  </div>
+</section>
             {/* PRODUITS ET COMMANDE */}
       <section id="produits" className="bg-[#f7f7f7] px-5 py-20">
         <div className="mx-auto max-w-7xl">
@@ -297,9 +313,31 @@ export default function Home() {
                     className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
                   >
                     <div className="flex h-36 items-center justify-center bg-gradient-to-br from-gray-200 to-gray-400">
-                      <div className="text-7xl transition duration-300 group-hover:scale-110">
-                        🧱
-                      </div>
+                      {product.category === "Pleines" ? (
+  <img
+    src="/brique-pleine.png"
+    alt="Brique pleine BMS"
+    className="h-28 w-full object-contain transition duration-300 group-hover:scale-110"
+  />
+) : product.category === "Creuses" ? (
+  <img
+  src="/brique-creuse.png"
+  alt="Brique creuse BMS"
+  className="h-28 w-full object-contain transition duration-300 group-hover:scale-110"
+/>
+) : product.category === "Pavés" ? (
+  <img
+    src="/brique-pave.png"
+    alt="Pavés BMS"
+    className="h-28 w-full object-contain transition duration-300 group-hover:scale-110"
+  />
+) : (
+ <img
+  src="/brique-hourdis.png"
+  alt="Hourdis BMS"
+  className="h-28 w-full object-contain transition duration-300 group-hover:scale-110"
+/>
+)}
                     </div>
 
                     <div className="p-5">
@@ -442,6 +480,44 @@ export default function Home() {
         </div>
       </section>
 
+      {/* NOTRE SAVOIR-FAIRE */}
+      <section id="savoir-faire" className="bg-white px-5 py-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="mx-auto mb-10 max-w-3xl text-center">
+            <span className="text-xs font-black uppercase tracking-[0.2em] text-[#ae3035]">
+              Au cœur de notre usine
+            </span>
+            <h2 className="mt-3 text-3xl font-black text-[#252525] sm:text-4xl">
+              Notre savoir-faire en action
+            </h2>
+            <p className="mt-4 text-base leading-7 text-gray-600">
+              De la fabrication au contrôle de qualité, découvrez les coulisses
+              de BMS, le travail de nos équipes et les différentes étapes de
+              production de nos briques.
+            </p>
+          </div>
+
+          <div className="mx-auto max-w-5xl overflow-hidden rounded-2xl bg-black shadow-2xl">
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              className="aspect-video w-full object-contain"
+            >
+              <source
+                src="/BMS_video_amelioree_720p.mp4"
+                type="video/mp4"
+              />
+              Votre navigateur ne prend pas en charge la lecture vidéo.
+            </video>
+          </div>
+
+          <p className="mt-5 text-center text-sm font-medium text-gray-500">
+            BMS – Briqueterie Moderne du Sénégal, la qualité au service de vos constructions.
+          </p>
+        </div>
+      </section>
+
       {/* CONTACT */}
       <section id="contact" className="bg-[#252525] px-5 py-16 text-white">
         <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-2">
@@ -458,9 +534,7 @@ export default function Home() {
               <a href="tel:+221762397283" className="block hover:text-red-300">
                 ☎ 76 239 72 83
               </a>
-              <a href="tel:+221762397283" className="block hover:text-red-300">
-                ☎ 76 239 72 83
-              </a>
+            
               <a
                 href="https://wa.me/221762397283"
                 target="_blank"
